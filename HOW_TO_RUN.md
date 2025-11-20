@@ -1,56 +1,152 @@
-## How to Run the Code
+﻿## How to Run the Code
 
-1. Make sure you have Python installed.
+### Prerequisites
 
-2. Set Up a Virtual Environment in VS Code:
+* Python 3.7 or higher
+* VS Code (or any terminal)
 
-* Open VS Code.
-* Open the terminal.
-* Navigate to your project directory:
+### Setup Instructions
 
-* *  cd path\to\your\project
-* Create a virtual environment:
+1. **Set Up a Virtual Environment:**
+   * Open VS Code.
+   * Open the terminal.
+   * Navigate to your project directory:
+     ```bash
+     cd path\to\your\project
+     ```
+   * Create a virtual environment:
+     ```bash
+     python -m venv venv
+     ```
+   * Activate the virtual environment:
+     * **Windows:**
+       ```bash
+       .\venv\Scripts\activate
+       ```
+     * **Mac/Linux:**
+       ```bash
+       source venv/bin/activate
+       ```
+     * Note: The virtual environment must be activated each time you open a new terminal session.
 
-* * python -m venv venv
-* Activate the virtual environment:
-* * Windows:
-* * * .\venv\Scripts\activate
+2. **Install Required Python Packages:**
+   * With the virtual environment activated, install the required packages:
+     ```bash
+     pip install numpy opencv-python-headless
+     ```
 
-* * Mac/Linux:
-* * * source venv/bin/activate
+3. **Configure VS Code Python Interpreter (Optional):**
+   * Open the Command Palette (Ctrl+Shift+P or Cmd+Shift+P).
+   * Type "Python: Select Interpreter" and choose the interpreter matching your virtual environment (e.g., Python 3.x.x (venv)).
 
-3.  Install Required Python Packages:
+4. **Prepare Input Files:**
+   * Place your input images in the input_images/ folder.
+   * Supported formats: TIFF, PNG, JPG, and other OpenCV-compatible formats.
 
-* In the terminal with the virtual environment activated, install the necessary packages:
+5. **Run the Script:**
+   * Ensure your virtual environment is activated.
+   * Run the script:
+     ```bash
+     python main.py
+     ```
+   * Processed images will be saved in the output_images/ folder.
 
-* * pip install numpy opencv-python-headless
+### Troubleshooting
 
-4. Configure VS Code Python Interpreter:
-
-* Open the Command Palette (Ctrl+Shift+P or Cmd+Shift+P).
-* Type Python: Select Interpreter and select the interpreter that matches your virtual environment. It should show up as something like Python 3.x.x (venv).
-
-5. Run the Script:
-
-* In the terminal, ensure your virtual environment is activated.
-Run the script:
-
-* * python main.py
-
-* Delete previous outputs to see the changes.
-
-* Following these steps should help you successfully run the image processing code using only NumPy and OpenCV in VS Code. If you encounter any issues, please let me know!
+* **Module not found errors:** Ensure the virtual environment is activated and all packages are installed (pip install numpy opencv-python-headless).
+* **No output images generated:** Check that input images exist in the input_images/ folder and are in supported formats.
+* **Permission errors:** On Mac/Linux, you may need to use chmod +x on shell scripts or run with appropriate permissions.
+* **Python version issues:** Verify you're using Python 3.7+ with python --version.
 
 ## Proof of Execution
 
-* Input and Output Folders before and after running the code. (Shown with 3 inputs for example)
+Below are examples of the script in action:
 
-![alt text](image.png)
-* Running the code.
+* **Before execution** - Input and Output folders (example with 3 inputs):
+  ![alt text](image.png)
 
-![alt text](image-1.png)
-* Input and Output Folders after running the code.
+* **During execution** - Running the code:
+  ![alt text](image-1.png)
 
-![alt text](image-2.png)
+* **After execution** - Results in the Output folder:
+  ![alt text](image-2.png)
 
-* Works with multiple inputs as well. 
+The script processes multiple input images efficiently.
+\"@; Set-Content -Path \"c:\\Users\\shiva\\Desktop\\C++\\CUDA_at_scale_project\\HOW_TO_RUN.md\" -Value 
+Remove-Item "c:\Users\shiva\Desktop\C++\CUDA_at_scale_project\HOW_TO_RUN.md"
+Get-ChildItem "c:\Users\shiva\Desktop\C++\CUDA_at_scale_project\" -Filter "HOW_TO_RUN*"
+@"
+## How to Run the Code
+
+### Prerequisites
+
+* Python 3.7 or higher
+* VS Code (or any terminal)
+
+### Setup Instructions
+
+1. **Set Up a Virtual Environment:**
+   * Open VS Code.
+   * Open the terminal.
+   * Navigate to your project directory:
+     ```bash
+     cd path\to\your\project
+     ```
+   * Create a virtual environment:
+     ```bash
+     python -m venv venv
+     ```
+   * Activate the virtual environment:
+     * **Windows:**
+       ```bash
+       .\venv\Scripts\activate
+       ```
+     * **Mac/Linux:**
+       ```bash
+       source venv/bin/activate
+       ```
+     * Note: The virtual environment must be activated each time you open a new terminal session.
+
+2. **Install Required Python Packages:**
+   * With the virtual environment activated, install the required packages:
+     ```bash
+     pip install numpy opencv-python-headless
+     ```
+
+3. **Configure VS Code Python Interpreter (Optional):**
+   * Open the Command Palette (Ctrl+Shift+P or Cmd+Shift+P).
+   * Type "Python: Select Interpreter" and choose the interpreter matching your virtual environment (e.g., Python 3.x.x (venv)).
+
+4. **Prepare Input Files:**
+   * Place your input images in the input_images/ folder.
+   * Supported formats: TIFF, PNG, JPG, and other OpenCV-compatible formats.
+
+5. **Run the Script:**
+   * Ensure your virtual environment is activated.
+   * Run the script:
+     ```bash
+     python main.py
+     ```
+   * Processed images will be saved in the output_images/ folder.
+
+### Troubleshooting
+
+* **Module not found errors:** Ensure the virtual environment is activated and all packages are installed (pip install numpy opencv-python-headless).
+* **No output images generated:** Check that input images exist in the input_images/ folder and are in supported formats.
+* **Permission errors:** On Mac/Linux, you may need to use chmod +x on shell scripts or run with appropriate permissions.
+* **Python version issues:** Verify you're using Python 3.7+ with python --version.
+
+## Proof of Execution
+
+Below are examples of the script in action:
+
+* **Before execution** - Input and Output folders (example with 3 inputs):
+  ![alt text](image.png)
+
+* **During execution** - Running the code:
+  ![alt text](image-1.png)
+
+* **After execution** - Results in the Output folder:
+  ![alt text](image-2.png)
+
+The script processes multiple input images efficiently.
